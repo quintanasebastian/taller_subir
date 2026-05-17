@@ -1,0 +1,21 @@
+{
+    "name": "taller/juego-loteria",
+    "description": "Juego de la lotería - taller DevOps v1.1",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "autoload": {
+        "classmap": [
+            "controller.php",
+            "model.php"
+        ]
+    },
+    "scripts": {
+        "lint": "php -l index.php && php -l controller.php && php -l model.php && php -l view.php && php -l config.php",
+        "test": "phpunit"
+    }
+}

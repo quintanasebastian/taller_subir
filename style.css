@@ -1,0 +1,179 @@
+:root {
+    --fondo: #0f172a;
+    --tarjeta: #1e293b;
+    --acento: #22c55e;
+    --acento-hover: #16a34a;
+    --secundario: #3b82f6;
+    --secundario-hover: #2563eb;
+    --texto: #f8fafc;
+    --texto-suave: #94a3b8;
+    --gano: #fbbf24;
+    --perdio: #f87171;
+    --over: #c084fc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    color: var(--texto);
+    background: radial-gradient(ellipse at top, #1e3a5f 0%, var(--fondo) 55%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.juego {
+    width: 100%;
+    max-width: 520px;
+    background: var(--tarjeta);
+    border-radius: 1.25rem;
+    padding: 2rem 1.75rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.cabecera {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.version {
+    margin: 0 0 0.5rem;
+    font-size: 0.75rem;
+    color: var(--texto-suave);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.cabecera h1 {
+    margin: 0 0 1rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.puntaje-label {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--texto-suave);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.puntaje-valor {
+    margin: 0.25rem 0 0;
+    font-size: 2.75rem;
+    font-weight: 800;
+    color: var(--acento);
+    line-height: 1;
+}
+
+.imagenes {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    margin: 0;
+}
+
+.carta {
+    margin: 0;
+    padding: 0.5rem;
+    background: #0f172a;
+    border-radius: 0.75rem;
+    border: 2px solid rgba(255, 255, 255, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+}
+
+.carta img {
+    display: block;
+    width: 88px;
+    height: 88px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+.resultado {
+    text-align: center;
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin: 1.25rem 0 0;
+}
+
+.resultado--gano { color: var(--gano); }
+.resultado--perdio { color: var(--perdio); }
+.resultado--over { color: var(--over); }
+
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-primario {
+    background: var(--acento);
+    color: #052e16;
+}
+
+.btn-primario:hover {
+    background: var(--acento-hover);
+}
+
+.btn-secundario {
+    background: var(--secundario);
+    color: #fff;
+}
+
+.btn-secundario:hover {
+    background: var(--secundario-hover);
+}
+
+.pie {
+    margin-top: 1.75rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+}
+
+.pie p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--texto-suave);
+    line-height: 1.5;
+}
+
+@media (max-width: 400px) {
+    .carta img {
+        width: 72px;
+        height: 72px;
+    }
+
+    .puntaje-valor {
+        font-size: 2.25rem;
+    }
+}
